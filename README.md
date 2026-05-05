@@ -1,7 +1,8 @@
-Скрипт спроектирован с упором на детальную отчетность в реальном времени. Каждый шаг сопровождается выводом в консоль, что позволяет контролировать процесс парсинга в Headless-режиме и быстро диагностировать ошибки на стороне сайта.
+### Пример работы парсера
 
+```text
 [*] Starting Selenium parser: 1_get_info.py
-[*] Opening: https://brain.com.ua/
+[*] Opening: [https://brain.com.ua/](https://brain.com.ua/)
 [+] Page loaded successfully.
 
 [*] Waiting for search field...
@@ -12,10 +13,10 @@
 [+] Search results container detected.
 [*] Locating the product title link...
 [+] Target found: Мобільний телефон Apple iPhone 15 128GB Black (MTP03)
-[*] Navigated to: https://brain.com.ua/ukr/...-p1044347.html
+[*] Navigated to: [https://brain.com.ua/ukr/...-p1044347.html](https://brain.com.ua/ukr/...-p1044347.html)
 
 [*] Verifying product page...
-[+] Verified: Container with data-name containing 'Apple iPhone 15 128GB Black' is present.
+[+] Verified: Container with data-name found.
 [+] H1 Title: Мобільний телефон Apple iPhone 15 128GB Black (MTP03)
 [+] Active price found: 32999
 
